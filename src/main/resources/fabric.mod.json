@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "id": "techmines_dungeons",
+  "version": "1.0.0",
+  "name": "TechMines Dungeons HUD",
+  "description": "Customizable HUD for TechMines Dungeons. Display only.",
+  "environment": "client",
+  "entrypoints": { "client": ["dev.tmdungeons.Mod"] },
+  "mixins": ["techmines_dungeons.mixins.json"],
+  "depends": { "minecraft": "1.21.11", "fabricloader": ">=0.18.0", "fabric-api": "*", "java": ">=21" }
+}

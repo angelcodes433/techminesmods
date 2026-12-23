@@ -1,0 +1,2 @@
+{ "required": true, "package": "dev.tmdungeons.mixin", "compatibilityLevel": "JAVA_21",
+  "client": ["BossBarHudAccessor"], "injectors": { "defaultRequire": 1 } }
